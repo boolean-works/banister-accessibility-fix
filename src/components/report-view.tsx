@@ -34,8 +34,8 @@ function Occurrences({ rule }: { rule: RuleGroup }) {
   )
 }
 
-function RuleBlock({ rule, level = 4 }: { rule: RuleGroup; level?: 3 | 4 }) {
-  const H = level === 3 ? "h3" : "h4"
+function RuleBlock({ rule, level = 4 }: { rule: RuleGroup; level?: 2 | 3 | 4 }) {
+  const H = (`h${level}`) as "h2" | "h3" | "h4"
   return (
     <div className="border-t border-line pt-4 first:border-0 first:pt-0">
       <H className="flex flex-wrap items-center gap-2 text-base font-semibold">
@@ -55,6 +55,9 @@ export function ReportView({ report, h1 = false, onNew }: { report: Report; h1?:
   const s = useMemo(() => summarise(report), [report])
   const [impact, setImpact] = useState<Impact | "all">("all")
   const H = h1 ? "h1" : "h2"
+  // Headings inside the tabs sit one level below the verdict.
+  const lvl = (h1 ? 2 : 3) as 2 | 3
+  const Sub = (`h${lvl}`) as "h2" | "h3"
   const criteria = impact === "all" ? s.failingCriteria : s.failingCriteria.map((g) => ({ ...g, rules: g.rules.filter((r) => r.impact === impact) })).filter((g) => g.rules.length)
   const perPage = report.pages.map((p) => {
     const wcag = p.violations.filter((v) => v.tags.some((t) => /^wcag\d/.test(t)))
@@ -126,7 +129,7 @@ export function ReportView({ report, h1 = false, onNew }: { report: Report; h1?:
               <DisclosureGroup allowsMultipleExpanded className="mt-4 space-y-3">
                 {criteria.map((g) => (
                   <Disclosure key={g.sc.id} id={g.sc.id} className="rounded-lg border border-line bg-card">
-                    <Heading level={3} className="m-0">
+                    <Heading level={lvl} className="m-0">
                       <RButton slot="trigger" className="group flex min-h-11 w-full cursor-pointer items-start justify-between gap-3 rounded-lg px-4 py-3 text-left outline-none data-hovered:bg-paper data-focus-visible:outline-3 data-focus-visible:outline-[#1f5fa8]">
                         <span className="flex flex-col gap-1">
                           <span className="font-display text-lg font-semibold">{g.sc.id} {g.sc.name}</span>
@@ -137,7 +140,7 @@ export function ReportView({ report, h1 = false, onNew }: { report: Report; h1?:
                     </Heading>
                     <DisclosurePanel className="px-4 pb-4">
                       <p className="rounded-md bg-paper px-3 py-2 text-sm"><strong>What this criterion asks:</strong> {g.sc.plain}</p>
-                      <div className="mt-4 space-y-4">{g.rules.map((r) => <RuleBlock key={r.id} rule={r} />)}</div>
+                      <div className="mt-4 space-y-4">{g.rules.map((r) => <RuleBlock key={r.id} rule={r} level={(lvl + 1) as 3 | 4} />)}</div>
                     </DisclosurePanel>
                   </Disclosure>
                 ))}
@@ -171,7 +174,7 @@ export function ReportView({ report, h1 = false, onNew }: { report: Report; h1?:
 
         <TabPanel id="bp" className="pt-5 outline-none">
           <p className="text-ink-2">These rules aren&apos;t tied to a WCAG success criterion, so they don&apos;t count as failures above. They often make a site harder to use with a screen reader, and fixing them is cheap.</p>
-          {s.bestPractice.length === 0 ? <p className="mt-4">Nothing found.</p> : <div className="mt-4 space-y-4 rounded-lg border border-line bg-card p-4">{s.bestPractice.map((r) => <RuleBlock key={r.id} rule={r} level={3} />)}</div>}
+          {s.bestPractice.length === 0 ? <p className="mt-4">Nothing found.</p> : <div className="mt-4 space-y-4 rounded-lg border border-line bg-card p-4">{s.bestPractice.map((r) => <RuleBlock key={r.id} rule={r} level={lvl} />)}</div>}
         </TabPanel>
 
         <TabPanel id="review" className="pt-5 outline-none">
@@ -180,7 +183,7 @@ export function ReportView({ report, h1 = false, onNew }: { report: Report; h1?:
             <ul className="mt-4 space-y-3">
               {s.needsReview.map((r) => (
                 <li key={r.id} className="rounded-lg border border-line bg-card p-4">
-                  <h3 className="text-base font-semibold">{r.help}{r.sc && <span className="font-normal text-ink-2"> · WCAG {r.sc.id} {r.sc.name}</span>}</h3>
+                  <Sub className="text-base font-semibold">{r.help}{r.sc && <span className="font-normal text-ink-2"> · WCAG {r.sc.id} {r.sc.name}</span>}</Sub>
                   <p className="mt-1 text-sm text-ink-2"><code>{r.id}</code> · {plural(r.occurrences.length, "element")} on {plural(r.pages.length, "page")}</p>
                   <p className="mt-2">{r.plain}</p>
                 </li>

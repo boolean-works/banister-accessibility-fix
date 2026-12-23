@@ -88,7 +88,7 @@ async function mobile(browser: Browser) {
   await shot(page, "mobile-home")
   await go(page, "/report/before")
   await page.getByRole("button", { name: /1\.4\.3 Contrast/ }).click()
-  await scrollTo(page, "h3:has-text('1.4.3')", 12)
+  await scrollTo(page, "h2:has-text('1.4.3')", 12)
   await shot(page, "mobile-report")
   await go(page, "/compare")
   await scrollTo(page, "#h-before", 16)

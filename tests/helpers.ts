@@ -32,9 +32,11 @@ export async function selfAudit(page: Page) {
   const v = await page.evaluate(async () => {
     const w = window as unknown as { axe: { run: (d: Document, o: unknown) => Promise<{ violations: { id: string; nodes: { target: string[] }[] }[] }> } }
     const r = await w.axe.run(document, { runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] } })
-    return r.violations.map((x) => `${x.id}: ${x.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(", ")}`)
+    // Plus the structural best-practice rules Banister reports on other sites.
+    const bp = await w.axe.run(document, { runOnly: { type: "rule", values: ["heading-order", "empty-heading", "page-has-heading-one", "landmark-one-main", "region", "landmark-unique"] } })
+    return [...r.violations, ...bp.violations].map((x) => `${x.id}: ${x.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(", ")}`)
   })
-  expect(v, "WCAG 2.2 AA violations on Banister's own page").toEqual([])
+  expect(v, "WCAG 2.2 AA and structural violations on Banister's own page").toEqual([])
 }
 
 export async function noOverclaims(page: Page) {
