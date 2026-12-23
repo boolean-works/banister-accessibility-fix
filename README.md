@@ -94,7 +94,7 @@ None. Banister doesn't need an account, key or paid service. The scanner, the re
   Feature tests cover the home outcome and its citations, the compare counts, report disclosures, the impact filter and pages table, the statement switching to "meet… on the pages tested" only after the manual tick (and the download), checklist persistence, and the API refusing a private address. Two tests run real scans through the UI: desktop scans the fixed sample (must pass on 5 pages, then fill the statement from the scan), mobile scans the as-built sample (must fail on 5 pages, grouped by criterion). Each project skips the other's scan.
   - Local: **32 passed, 2 skipped** (the other project's real scan), 24 December 2026.
   - Live (`BASE_URL=https://banister-accessibility-fix.vercel.app pnpm test:e2e`): **32 passed, 2 skipped**, 24 December 2026.
-- **Lighthouse (mobile, live, 24 December 2026):** `/`, `/scan`, `/compare`, `/report/before`, `/report/after`, `/statement`, `/manual-checks` and `/method` all scored 100 / 100 / 100 / 100. `/report/before` scored 99 for performance on the first run after the deploy and 100 on the re-run. `/scan` scored 91 for SEO on the first run because Lighthouse's robots.txt fetch timed out, and 100 on the re-run.
+- **Lighthouse (mobile, live, final deploy, 24 December 2026):** `/`, `/scan`, `/compare`, `/report/before`, `/report/after`, `/statement`, `/manual-checks` and `/method` all scored 100 / 100 / 100 / 100 (performance, accessibility, best practices, SEO).
 
 ## Stack
 
