@@ -10,7 +10,7 @@ const FIXES = [
   ["1.1.1", "Alt text on images that carry meaning; alt=\"\" on decorative ones"],
   ["1.3.1", "Real headings, lists and a table for opening hours; labels tied to fields"],
   ["1.4.1", "Menu markers and form errors in text, not colour alone; underlined links"],
-  ["1.4.3", "Two colour tokens darkened: grey text 2.4:1 → 6.1:1, white on orange 2.9:1 → 5.2:1"],
+  ["1.4.3", "Two colour tokens darkened: grey text 2.4:1 → 6.1:1, white on orange 3.1:1 → 5.6:1"],
   ["1.4.4", "Pinch zoom turned back on"],
   ["2.1.1", "Clickable divs replaced with buttons; menu tabs work with arrow keys"],
   ["2.2.2", "Carousel no longer autoplays"],
