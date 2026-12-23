@@ -44,7 +44,7 @@ function RuleBlock({ rule, level = 4 }: { rule: RuleGroup; level?: 3 | 4 }) {
       <p className="mt-1 text-sm text-ink-2"><code>{rule.id}</code> · {plural(rule.occurrences.length, "element")} on {plural(rule.pages.length, "page")}</p>
       <p className="mt-2">{rule.plain}</p>
       <p className="mt-2"><strong>Fix in the code:</strong> {rule.fix}</p>
-      {rule.example && <pre className="mt-2 overflow-x-auto rounded-md border border-pass/30 bg-pass-bg p-3 text-sm text-[#123f29]"><code>{rule.example}</code></pre>}
+      {rule.example && <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words rounded-md border border-pass/30 bg-pass-bg p-3 text-sm text-[#123f29]"><code>{rule.example}</code></pre>}
       <Occurrences rule={rule} />
       <p className="mt-2 text-sm prose-a"><a href={rule.helpUrl} target="_blank" rel="noreferrer">How axe-core tests this ({rule.id})<span className="sr-only"> (opens in a new tab)</span></a></p>
     </div>

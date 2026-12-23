@@ -10,7 +10,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test:unit": "tsx --test \"src/**/*.test.ts\"",
     "test:e2e": "playwright test",
-    "samples": "tsx scripts/sample-reports.ts"
+    "samples": "tsx scripts/sample-reports.ts",
+    "shots": "tsx scripts/shots.ts"
   },
   "dependencies": {
     "@sparticuz/chromium": "158.0.1",

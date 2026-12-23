@@ -1,11 +1,11 @@
 {
- "id": "r_my0ndrmp",
+ "id": "r_my0nxpqw",
  "site": "https://banister-sample-restaurant-site.vercel.app",
- "startedAt": "2026-12-23T21:31:15.969Z",
- "ms": 7072,
+ "startedAt": "2026-12-23T21:46:44.216Z",
+ "ms": 9504,
  "engine": {
   "axe": "4.14.1",
-  "browser": "Playwright Chromium 161.0.8219.4",
+  "browser": "@sparticuz/chromium 158.0.8127.0",
   "runner": "playwright-core"
  },
  "standard": "WCAG 2.2 AA",
@@ -19,7 +19,7 @@
    "url": "https://banister-sample-restaurant-site.vercel.app/",
    "title": "Halsted Table Group",
    "status": 200,
-   "ms": 1278,
+   "ms": 2080,
    "violations": [
     {
      "id": "color-contrast",
@@ -352,7 +352,7 @@
    "url": "https://banister-sample-restaurant-site.vercel.app/menus",
    "title": "Menus",
    "status": 200,
-   "ms": 847,
+   "ms": 1244,
    "violations": [
     {
      "id": "color-contrast",
@@ -663,7 +663,7 @@
    "url": "https://banister-sample-restaurant-site.vercel.app/locations",
    "title": "Locations",
    "status": 200,
-   "ms": 2223,
+   "ms": 3086,
    "violations": [
     {
      "id": "color-contrast",
@@ -1035,7 +1035,7 @@
    "url": "https://banister-sample-restaurant-site.vercel.app/reservations",
    "title": "Reservations",
    "status": 200,
-   "ms": 889,
+   "ms": 1532,
    "violations": [
     {
      "id": "color-contrast",
@@ -1440,7 +1440,7 @@
    "url": "https://banister-sample-restaurant-site.vercel.app/about",
    "title": "About",
    "status": 200,
-   "ms": 855,
+   "ms": 1235,
    "violations": [
     {
      "id": "color-contrast",
