@@ -1,0 +1,148 @@
+{
+ "id": "r_my0ndwx4",
+ "site": "https://banister-sample-restaurant-site-fix.vercel.app",
+ "startedAt": "2026-12-23T21:31:23.054Z",
+ "ms": 6842,
+ "engine": {
+  "axe": "4.14.1",
+  "browser": "Playwright Chromium 161.0.8219.4",
+  "runner": "playwright-core"
+ },
+ "standard": "WCAG 2.2 AA",
+ "sitemap": {
+  "found": true,
+  "url": "https://banister-sample-restaurant-site-fix.vercel.app/sitemap.xml",
+  "listed": 5
+ },
+ "pages": [
+  {
+   "url": "https://banister-sample-restaurant-site-fix.vercel.app/",
+   "title": "Halsted Table Group",
+   "status": 200,
+   "ms": 1191,
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".text-bark",
+       "html": "<p class=\"font-serif text-4xl text-bark sm:text-5xl\">Wood-fired, West Loop</p>",
+       "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+      },
+      {
+       "target": ".text-lg",
+       "html": "<p class=\"mt-2 text-lg text-ash\">Kettle &amp; Crane<!-- --> <span class=\"sr-only\">(slide <!-- -->1<!-- --> of <!-- -->3<!-- -->)</span></p>",
+       "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site-fix.vercel.app/menus",
+   "title": "Menus · Halsted Table Group",
+   "status": 200,
+   "ms": 821,
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "aria-valid-attr-value",
+     "impact": "critical",
+     "help": "ARIA attributes must conform to valid values",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-valid-attr-value?application=axeAPI",
+     "tags": [
+      "cat.aria",
+      "wcag2a",
+      "wcag412",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "RGAAv4",
+      "RGAA-7.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "section[aria-labelledby=\"s-kettle-To start\"]",
+       "html": "<section aria-labelledby=\"s-kettle-To start\">",
+       "summary": "Fix all of the following:\n  ARIA attribute element ID does not exist on the page or is a descendant of a different shadow DOM tree: aria-labelledby=\"s-kettle-To start\""
+      },
+      {
+       "target": "section[aria-labelledby=\"s-kettle-From the fire\"]",
+       "html": "<section aria-labelledby=\"s-kettle-From the fire\">",
+       "summary": "Fix all of the following:\n  ARIA attribute element ID does not exist on the page or is a descendant of a different shadow DOM tree: aria-labelledby=\"s-kettle-From the fire\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site-fix.vercel.app/locations",
+   "title": "Locations · Halsted Table Group",
+   "status": 200,
+   "ms": 2626,
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "frame-tested",
+     "impact": "critical",
+     "help": "Frames should be tested with axe-core",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=axeAPI",
+     "tags": [
+      "cat.structure",
+      "best-practice",
+      "review-item"
+     ],
+     "nodes": [
+      {
+       "target": "section[aria-labelledby=\"loc-kettle\"] > iframe",
+       "html": "<iframe title=\"Map of Kettle &amp; Crane's area, West Loop\" src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.66,41.877,-87.64,41.889&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      },
+      {
+       "target": "section[aria-labelledby=\"loc-lantern\"] > iframe",
+       "html": "<iframe title=\"Map of Lantern &amp; Loaf's area, Andersonville\" src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.675,41.975,-87.66,41.985&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      },
+      {
+       "target": "section[aria-labelledby=\"loc-pier\"] > iframe",
+       "html": "<iframe title=\"Map of Pierline's area, Streeterville\" src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.625,41.888,-87.61,41.896&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site-fix.vercel.app/reservations",
+   "title": "Reservations · Halsted Table Group",
+   "status": 200,
+   "ms": 829,
+   "violations": [],
+   "incomplete": []
+  },
+  {
+   "url": "https://banister-sample-restaurant-site-fix.vercel.app/about",
+   "title": "About · Halsted Table Group",
+   "status": 200,
+   "ms": 819,
+   "violations": [],
+   "incomplete": []
+  }
+ ],
+ "label": "Sample site after code fixes (fixed branch)"
+}

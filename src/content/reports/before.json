@@ -1,0 +1,1742 @@
+{
+ "id": "r_my0ndrmp",
+ "site": "https://banister-sample-restaurant-site.vercel.app",
+ "startedAt": "2026-12-23T21:31:15.969Z",
+ "ms": 7072,
+ "engine": {
+  "axe": "4.14.1",
+  "browser": "Playwright Chromium 161.0.8219.4",
+  "runner": "playwright-core"
+ },
+ "standard": "WCAG 2.2 AA",
+ "sitemap": {
+  "found": true,
+  "url": "https://banister-sample-restaurant-site.vercel.app/sitemap.xml",
+  "listed": 5
+ },
+ "pages": [
+  {
+   "url": "https://banister-sample-restaurant-site.vercel.app/",
+   "title": "Halsted Table Group",
+   "status": 200,
+   "ms": 1278,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".bg-ember",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".max-w-2xl",
+       "html": "<p class=\"mt-3 max-w-2xl text-ash\">Halsted Table Group<!-- --> runs three restaurants across Chicago. Book a table, see the menus, or plan a private dinner.</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(1) > p",
+       "html": "<p class=\"text-sm text-ash\">West Loop<!-- --> · <!-- -->Wood-fired brasserie</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(1) > .inline-block.text-ember.mt-2",
+       "html": "<a class=\"mt-2 inline-block text-sm text-ember\" href=\"/menus\">Read more</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #d9792b, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(2) > p",
+       "html": "<p class=\"text-sm text-ash\">Andersonville<!-- --> · <!-- -->Bakery and all-day café</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(2) > .inline-block.text-ember.mt-2",
+       "html": "<a class=\"mt-2 inline-block text-sm text-ember\" href=\"/menus\">Read more</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #d9792b, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(3) > p",
+       "html": "<p class=\"text-sm text-ash\">Streeterville<!-- --> · <!-- -->Oysters and Great Lakes fish</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(3) > .inline-block.text-ember.mt-2",
+       "html": "<a class=\"mt-2 inline-block text-sm text-ember\" href=\"/menus\">Read more</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #d9792b, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "p:nth-child(1)",
+       "html": "<p>Halsted Table Group<!-- --> · 3 restaurants in Chicago · hello@example.com</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-1",
+       "html": "<p class=\"mt-1\">Business details shown are sample content. <!-- -->Halsted Table Group<!-- --> is fictional. Banister is a Boolean Works product · <a href=\"https://booleanworks.com\">booleanworks.com</a></p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "a[href$=\"booleanworks.com\"]",
+       "html": "<a href=\"https://booleanworks.com\">booleanworks.com</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "tags": [
+      "cat.language",
+      "wcag2a",
+      "wcag311",
+      "TTv5",
+      "TT11.a",
+      "EN-301-549",
+      "EN-9.3.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-8.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+      }
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "img[src$=\"logo.svg\"]",
+       "html": "<img src=\"/img/logo.svg\" width=\"220\" height=\"40\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": ".inset-0",
+       "html": "<img src=\"/img/hero.svg\" class=\"absolute inset-0 h-full w-full object-cover\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": ".h-56",
+       "html": "<img src=\"/img/kettle.svg\" class=\"h-56 rounded\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": ".p-4.bg-white.rounded:nth-child(1) > img[src$=\"kettle.svg\"]",
+       "html": "<img src=\"/img/kettle.svg\" class=\"rounded\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": "img[src$=\"lantern.svg\"]",
+       "html": "<img src=\"/img/lantern.svg\" class=\"rounded\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": "img[src$=\"pier.svg\"]",
+       "html": "<img src=\"/img/pier.svg\" class=\"rounded\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag244",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.2.4.4",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-6.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      },
+      {
+       "target": "a[href$=\"instagram.com/\"]",
+       "html": "<a href=\"https://instagram.com/\" class=\"text-xs\">",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "tags": [
+      "cat.sensory-and-visual-cues",
+      "wcag2aa",
+      "wcag144",
+      "EN-301-549",
+      "EN-9.1.4.4",
+      "ACT",
+      "RGAAv4",
+      "RGAA-10.4.2"
+     ],
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "summary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice",
+      "RGAAv4",
+      "RGAA-9.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".gap-6.items-center.flex > a[href$=\"menus\"]",
+       "html": "<a href=\"/menus\">Menus</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"locations\"]",
+       "html": "<a href=\"/locations\">Locations</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"about\"]",
+       "html": "<a href=\"/about\">About</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".bg-ember",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "body > div:nth-child(3)",
+       "html": "<div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-16",
+       "html": "<div class=\"mt-16 border-t border-ash/40 px-6 py-8 text-xs text-ash\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".text-5xl",
+       "html": "<div class=\"font-serif text-5xl text-white\">Wood-fired, West Loop</div>",
+       "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+      },
+      {
+       "target": ".text-lg",
+       "html": "<div class=\"mt-2 text-lg text-ash\">Kettle &amp; Crane</div>",
+       "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site.vercel.app/menus",
+   "title": "Menus",
+   "status": 200,
+   "ms": 847,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-2",
+       "html": "<p class=\"mt-2 text-sm text-ash\">Green dot = vegetarian. Orange dot = gluten-free. Menus change with the seasons. <a href=\"/menus.pdf\" class=\"text-ember\">Click here</a> for the printable menu.</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".text-ember",
+       "html": "<a href=\"/menus.pdf\" class=\"text-ember\">Click here</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.77 (foreground color: #d9792b, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".bg-white.cursor-pointer.px-4:nth-child(2)",
+       "html": "<div class=\"cursor-pointer px-4 py-2 text-sm bg-white text-ash\">Lantern &amp; Loaf</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".bg-white.cursor-pointer.px-4:nth-child(3)",
+       "html": "<div class=\"cursor-pointer px-4 py-2 text-sm bg-white text-ash\">Pierline</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "div:nth-child(1) > .border-b.border-ash\\/30.py-3:nth-child(2) > div:nth-child(1) > .text-ash.text-sm",
+       "html": "<div class=\"text-sm text-ash\">Whipped feta, dukkah, honey</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "div:nth-child(1) > .border-b.border-ash\\/30.py-3:nth-child(3) > div:nth-child(1) > .text-ash.text-sm",
+       "html": "<div class=\"text-sm text-ash\">Rye toast, pickled shallot</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "div:nth-child(2) > .border-b.border-ash\\/30.py-3:nth-child(2) > div:nth-child(1) > .text-ash.text-sm",
+       "html": "<div class=\"text-sm text-ash\">Celeriac, horseradish, jus</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "div:nth-child(2) > .border-b.border-ash\\/30.py-3:nth-child(3) > div:nth-child(1) > .text-ash.text-sm",
+       "html": "<div class=\"text-sm text-ash\">Grilled lemon, salsa verde</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".border-b.border-ash\\/30.py-3:nth-child(4) > div:nth-child(1) > .text-ash.text-sm",
+       "html": "<div class=\"text-sm text-ash\">Maitake, parmesan, herbs</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "p:nth-child(1)",
+       "html": "<p>Halsted Table Group<!-- --> · 3 restaurants in Chicago · hello@example.com</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-1",
+       "html": "<p class=\"mt-1\">Business details shown are sample content. <!-- -->Halsted Table Group<!-- --> is fictional. Banister is a Boolean Works product · <a href=\"https://booleanworks.com\">booleanworks.com</a></p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "a[href$=\"booleanworks.com\"]",
+       "html": "<a href=\"https://booleanworks.com\">booleanworks.com</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "tags": [
+      "cat.language",
+      "wcag2a",
+      "wcag311",
+      "TTv5",
+      "TT11.a",
+      "EN-301-549",
+      "EN-9.3.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-8.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+      }
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "img",
+       "html": "<img src=\"/img/logo.svg\" width=\"220\" height=\"40\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+     ]
+    },
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "help": "Links must be distinguishable without relying on color",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2a",
+      "wcag141",
+      "TTv5",
+      "TT13.a",
+      "EN-301-549",
+      "EN-9.1.4.1",
+      "RGAAv4",
+      "RGAA-10.6.1"
+     ],
+     "nodes": [
+      {
+       "target": ".text-ember",
+       "html": "<a href=\"/menus.pdf\" class=\"text-ember\">Click here</a>",
+       "summary": "Fix any of the following:\n  The link has insufficient color contrast of 1.17:1 with the surrounding text. (Minimum contrast is 3:1, link text: #d9792b, surrounding text: #a39e96)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag244",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.2.4.4",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-6.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      },
+      {
+       "target": "a[href$=\"instagram.com/\"]",
+       "html": "<a href=\"https://instagram.com/\" class=\"text-xs\">",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "tags": [
+      "cat.sensory-and-visual-cues",
+      "wcag2aa",
+      "wcag144",
+      "EN-301-549",
+      "EN-9.1.4.4",
+      "ACT",
+      "RGAAv4",
+      "RGAA-10.4.2"
+     ],
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "summary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice",
+      "RGAAv4",
+      "RGAA-9.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"menus\"]",
+       "html": "<a href=\"/menus\">Menus</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"locations\"]",
+       "html": "<a href=\"/locations\">Locations</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"about\"]",
+       "html": "<a href=\"/about\">About</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "body > div:nth-child(3)",
+       "html": "<div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-16",
+       "html": "<div class=\"mt-16 border-t border-ash/40 px-6 py-8 text-xs text-ash\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  },
+  {
+   "url": "https://banister-sample-restaurant-site.vercel.app/locations",
+   "title": "Locations",
+   "status": 200,
+   "ms": 2223,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > div > p:nth-child(2)",
+       "html": "<p class=\"text-ash\">West Loop<!-- -->, Chicago</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(2)",
+       "html": "<div class=\"text-ash\">5pm-10pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(4)",
+       "html": "<div class=\"text-ash\">5pm-11pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(6)",
+       "html": "<div class=\"text-ash\">4pm-9pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > div > p:nth-child(2)",
+       "html": "<p class=\"text-ash\">Andersonville<!-- -->, Chicago</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(2)",
+       "html": "<div class=\"text-ash\">5pm-10pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(4)",
+       "html": "<div class=\"text-ash\">5pm-11pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash:nth-child(6)",
+       "html": "<div class=\"text-ash\">11am-3pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(3) > div > p:nth-child(2)",
+       "html": "<p class=\"text-ash\">Streeterville<!-- -->, Chicago</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(3) > div > .mt-4.grid-cols-2.gap-y-1 > .text-ash",
+       "html": "<div class=\"text-ash\">11:30am-10pm</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "p:nth-child(1)",
+       "html": "<p>Halsted Table Group<!-- --> · 3 restaurants in Chicago · hello@example.com</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-1",
+       "html": "<p class=\"mt-1\">Business details shown are sample content. <!-- -->Halsted Table Group<!-- --> is fictional. Banister is a Boolean Works product · <a href=\"https://booleanworks.com\">booleanworks.com</a></p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "a[href$=\"booleanworks.com\"]",
+       "html": "<a href=\"https://booleanworks.com\">booleanworks.com</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "help": "Frames must have an accessible name",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-title?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.i",
+      "TTv5",
+      "TT12.d",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "RGAAv4",
+      "RGAA-2.1.1"
+     ],
+     "nodes": [
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.66,41.877,-87.64,41.889&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.675,41.975,-87.66,41.985&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(3) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.625,41.888,-87.61,41.896&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "tags": [
+      "cat.language",
+      "wcag2a",
+      "wcag311",
+      "TTv5",
+      "TT11.a",
+      "EN-301-549",
+      "EN-9.3.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-8.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+      }
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "img",
+       "html": "<img src=\"/img/logo.svg\" width=\"220\" height=\"40\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag244",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.2.4.4",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-6.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      },
+      {
+       "target": "a[href$=\"instagram.com/\"]",
+       "html": "<a href=\"https://instagram.com/\" class=\"text-xs\">",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "tags": [
+      "cat.sensory-and-visual-cues",
+      "wcag2aa",
+      "wcag144",
+      "EN-301-549",
+      "EN-9.1.4.4",
+      "ACT",
+      "RGAAv4",
+      "RGAA-10.4.2"
+     ],
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "summary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice",
+      "RGAAv4",
+      "RGAA-9.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"menus\"]",
+       "html": "<a href=\"/menus\">Menus</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"locations\"]",
+       "html": "<a href=\"/locations\">Locations</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"about\"]",
+       "html": "<a href=\"/about\">About</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".text-4xl",
+       "html": "<div class=\"font-serif text-4xl\">Locations</div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > div",
+       "html": "<div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > div",
+       "html": "<div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(3) > div",
+       "html": "<div><h3 class=\"font-serif text-2xl\">Pierline</h3><p class=\"text-ash\">Streeterville<!-- -->, Chicago</p><p class=\"mt-2\"><a href=\"tel:3125550163\">(312) 555-0163</a></p><div class=\"mt-4 grid grid-cols-2 gap-y-1 text-sm\"><div>Mon-Sun</div><div class=\"text-ash\">11:30am-10pm</div></div></div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-16",
+       "html": "<div class=\"mt-16 border-t border-ash/40 px-6 py-8 text-xs text-ash\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "frame-tested",
+     "impact": "critical",
+     "help": "Frames should be tested with axe-core",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/frame-tested?application=axeAPI",
+     "tags": [
+      "cat.structure",
+      "best-practice",
+      "review-item"
+     ],
+     "nodes": [
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(1) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.66,41.877,-87.64,41.889&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(2) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.675,41.975,-87.66,41.985&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      },
+      {
+       "target": ".md\\:grid-cols-2.gap-6.grid:nth-child(3) > iframe",
+       "html": "<iframe src=\"https://www.openstreetmap.org/export/embed.html?bbox=-87.625,41.888,-87.61,41.896&amp;layer=mapnik\" class=\"h-56 w-full border-0\" loading=\"lazy\"></iframe>",
+       "summary": "Fix all of the following:\n  The iframe still has to be tested with axe-core"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site.vercel.app/reservations",
+   "title": "Reservations",
+   "status": 200,
+   "ms": 889,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".py-1\\.5",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-2",
+       "html": "<p class=\"mt-2 text-sm text-ash\">Parties of 7 or more, call the restaurant.</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mb-2",
+       "html": "<div class=\"mb-2 text-sm text-ash\">Time</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.66 (foreground color: #a39e96, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".inline-block",
+       "html": "<div class=\"inline-block cursor-pointer bg-ember px-5 py-2 text-white\">Book table</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "p:nth-child(1)",
+       "html": "<p>Halsted Table Group<!-- --> · 3 restaurants in Chicago · hello@example.com</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-1",
+       "html": "<p class=\"mt-1\">Business details shown are sample content. <!-- -->Halsted Table Group<!-- --> is fictional. Banister is a Boolean Works product · <a href=\"https://booleanworks.com\">booleanworks.com</a></p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "a[href$=\"booleanworks.com\"]",
+       "html": "<a href=\"https://booleanworks.com\">booleanworks.com</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "tags": [
+      "cat.language",
+      "wcag2a",
+      "wcag311",
+      "TTv5",
+      "TT11.a",
+      "EN-301-549",
+      "EN-9.3.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-8.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+      }
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "img",
+       "html": "<img src=\"/img/logo.svg\" width=\"220\" height=\"40\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "label",
+     "impact": "critical",
+     "help": "Form elements must have labels",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=axeAPI",
+     "tags": [
+      "cat.forms",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.n",
+      "TTv5",
+      "TT5.c",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.1.1"
+     ],
+     "nodes": [
+      {
+       "target": ".flex-1",
+       "html": "<input type=\"date\" class=\"flex-1 border border-ash/40 px-3 py-2\">",
+       "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag244",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.2.4.4",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-6.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      },
+      {
+       "target": "a[href$=\"instagram.com/\"]",
+       "html": "<a href=\"https://instagram.com/\" class=\"text-xs\">",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "tags": [
+      "cat.sensory-and-visual-cues",
+      "wcag2aa",
+      "wcag144",
+      "EN-301-549",
+      "EN-9.1.4.4",
+      "ACT",
+      "RGAAv4",
+      "RGAA-10.4.2"
+     ],
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "summary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+      }
+     ]
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice",
+      "RGAAv4",
+      "RGAA-9.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"menus\"]",
+       "html": "<a href=\"/menus\">Menus</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"locations\"]",
+       "html": "<a href=\"/locations\">Locations</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"about\"]",
+       "html": "<a href=\"/about\">About</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".py-1\\.5",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".font-serif",
+       "html": "<div class=\"font-serif text-4xl\">Book a table</div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-2",
+       "html": "<p class=\"mt-2 text-sm text-ash\">Parties of 7 or more, call the restaurant.</p>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "select",
+       "html": "<select class=\"w-full border border-ash/40 px-3 py-2\"><option>Kettle &amp; Crane</option><option>Lantern &amp; Loaf</option><option>Pierline</option></select>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".gap-3",
+       "html": "<div class=\"flex gap-3\"><input type=\"date\" class=\"flex-1 border border-ash/40 px-3 py-2\"><input type=\"number\" min=\"1\" max=\"12\" placeholder=\"Guests\" class=\"w-28 border border-ash/40 px-3 py-2\"></div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mb-2",
+       "html": "<div class=\"mb-2 text-sm text-ash\">Time</div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "input[placeholder=\"Full name *\"]",
+       "html": "<input placeholder=\"Full name *\" class=\"w-full border px-3 py-2 border-ash/40\" tabindex=\"2\" value=\"\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "input[placeholder=\"Email *\"]",
+       "html": "<input placeholder=\"Email *\" class=\"w-full border px-3 py-2 border-ash/40\" tabindex=\"1\" value=\"\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "input[placeholder=\"Phone\"]",
+       "html": "<input placeholder=\"Phone\" class=\"w-full border border-ash/40 px-3 py-2\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "textarea",
+       "html": "<textarea placeholder=\"Allergies or occasion\" class=\"w-full border border-ash/40 px-3 py-2\"></textarea>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".inline-block",
+       "html": "<div class=\"inline-block cursor-pointer bg-ember px-5 py-2 text-white\">Book table</div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-16",
+       "html": "<div class=\"mt-16 border-t border-ash/40 px-6 py-8 text-xs text-ash\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+     ]
+    },
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "help": "Select element must have an accessible name",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/select-name?application=axeAPI",
+     "tags": [
+      "cat.forms",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.n",
+      "TTv5",
+      "TT5.c",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "select",
+       "html": "<select class=\"w-full border border-ash/40 px-3 py-2\"><option>Kettle &amp; Crane</option><option>Lantern &amp; Loaf</option><option>Pierline</option></select>",
+       "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "tabindex",
+     "impact": "serious",
+     "help": "Elements should not have tabindex greater than zero",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/tabindex?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "input[placeholder=\"Full name *\"]",
+       "html": "<input placeholder=\"Full name *\" class=\"w-full border px-3 py-2 border-ash/40\" tabindex=\"2\" value=\"\">",
+       "summary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+      },
+      {
+       "target": "input[placeholder=\"Email *\"]",
+       "html": "<input placeholder=\"Email *\" class=\"w-full border px-3 py-2 border-ash/40\" tabindex=\"1\" value=\"\">",
+       "summary": "Fix any of the following:\n  Element has a tabindex greater than 0"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "bypass",
+     "impact": "serious",
+     "help": "Page must have means to bypass repeated blocks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/bypass?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "wcag2a",
+      "wcag241",
+      "section508",
+      "section508.22.o",
+      "TTv5",
+      "TT9.a",
+      "EN-301-549",
+      "EN-9.2.4.1",
+      "RGAAv4",
+      "RGAA-12.7.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  No valid skip link found\n  Page does not have a heading\n  Page does not have a landmark region"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "url": "https://banister-sample-restaurant-site.vercel.app/about",
+   "title": "About",
+   "status": 200,
+   "ms": 855,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "nodes": [
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.12 (foreground color: #ffffff, background color: #d9792b, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-3",
+       "html": "<p class=\"mt-3 max-w-2xl text-ash\">Halsted Table Group<!-- --> started with one wood-fired kitchen in the West Loop. Today we run three restaurants, each with its own chef and menu, sharing suppliers from farms across Illinois, Wisconsin and Michigan.</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-2",
+       "html": "<p class=\"mt-2 max-w-2xl text-ash\">Each restaurant has a private room for 12 to 30 guests. Email events@example.com.</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "p:nth-child(1)",
+       "html": "<p>Halsted Table Group<!-- --> · 3 restaurants in Chicago · hello@example.com</p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": ".mt-1",
+       "html": "<p class=\"mt-1\">Business details shown are sample content. <!-- -->Halsted Table Group<!-- --> is fictional. Banister is a Boolean Works product · <a href=\"https://booleanworks.com\">booleanworks.com</a></p>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": "a[href$=\"booleanworks.com\"]",
+       "html": "<a href=\"https://booleanworks.com\">booleanworks.com</a>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 2.36 (foreground color: #a39e96, background color: #f6f1e9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "empty-heading",
+     "impact": "minor",
+     "help": "Headings should not be empty",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/empty-heading?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "h2",
+       "html": "<h2 class=\"mt-6 font-serif text-2xl\"></h2>",
+       "summary": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "h5:nth-child(4)",
+       "html": "<h5 class=\"mt-8 font-serif text-xl\">What we care about</h5>",
+       "summary": "Fix any of the following:\n  Heading order invalid"
+      }
+     ]
+    },
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "help": "<html> element must have a lang attribute",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=axeAPI",
+     "tags": [
+      "cat.language",
+      "wcag2a",
+      "wcag311",
+      "TTv5",
+      "TT11.a",
+      "EN-301-549",
+      "EN-9.3.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-8.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix any of the following:\n  The <html> element does not have a lang attribute"
+      }
+     ]
+    },
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "help": "Images must have alternative text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+     "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+     ],
+     "nodes": [
+      {
+       "target": "img",
+       "html": "<img src=\"/img/logo.svg\" width=\"220\" height=\"40\">",
+       "summary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/landmark-one-main?application=axeAPI",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "nodes": [
+      {
+       "target": "html",
+       "html": "<html>",
+       "summary": "Fix all of the following:\n  Document does not have a main landmark"
+      }
+     ]
+    },
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "help": "Links must have discernible text",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-name?application=axeAPI",
+     "tags": [
+      "cat.name-role-value",
+      "wcag2a",
+      "wcag244",
+      "wcag412",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT6.a",
+      "EN-301-549",
+      "EN-9.2.4.4",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-6.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      },
+      {
+       "target": "a[href$=\"instagram.com/\"]",
+       "html": "<a href=\"https://instagram.com/\" class=\"text-xs\">",
+       "summary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+      }
+     ]
+    },
+    {
+     "id": "listitem",
+     "impact": "serious",
+     "help": "<li> elements must be contained in a <ul> or <ol>",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/listitem?application=axeAPI",
+     "tags": [
+      "cat.structure",
+      "wcag2a",
+      "wcag131",
+      "EN-301-549",
+      "EN-9.1.3.1",
+      "RGAAv4",
+      "RGAA-9.3.1"
+     ],
+     "nodes": [
+      {
+       "target": "li:nth-child(5)",
+       "html": "<li>Cooking with what's in season around the Great Lakes</li>",
+       "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+      },
+      {
+       "target": "li:nth-child(6)",
+       "html": "<li>Paying our teams fairly, with health cover from day one</li>",
+       "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+      },
+      {
+       "target": "li:nth-child(7)",
+       "html": "<li>Being a good neighbor</li>",
+       "summary": "Fix any of the following:\n  List item does not have a <ul> or <ol> parent element. Ensure the <li> is a direct child of a <ul> or <ol>, or that the parent has role=\"list\"."
+      }
+     ]
+    },
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "help": "Zooming and scaling must not be disabled",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=axeAPI",
+     "tags": [
+      "cat.sensory-and-visual-cues",
+      "wcag2aa",
+      "wcag144",
+      "EN-301-549",
+      "EN-9.1.4.4",
+      "ACT",
+      "RGAAv4",
+      "RGAA-10.4.2"
+     ],
+     "nodes": [
+      {
+       "target": "meta[name=\"viewport\"]",
+       "html": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\">",
+       "summary": "Fix any of the following:\n  maximum-scale=1 on <meta> tag disables zooming on mobile devices"
+      }
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/region?application=axeAPI",
+     "tags": [
+      "cat.keyboard",
+      "best-practice",
+      "RGAAv4",
+      "RGAA-9.2.1"
+     ],
+     "nodes": [
+      {
+       "target": "a[href=\"/\"]",
+       "html": "<a href=\"/\"><img src=\"/img/logo.svg\" width=\"220\" height=\"40\"></a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"menus\"]",
+       "html": "<a href=\"/menus\">Menus</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"locations\"]",
+       "html": "<a href=\"/locations\">Locations</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "a[href$=\"about\"]",
+       "html": "<a href=\"/about\">About</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".rounded",
+       "html": "<a class=\"rounded bg-ember px-3 py-1.5 text-white\" href=\"/reservations\">Reserve</a>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": "div:nth-child(3)",
+       "html": "<div>",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      },
+      {
+       "target": ".mt-16",
+       "html": "<div class=\"mt-16 border-t border-ash/40 px-6 py-8 text-xs text-ash\">",
+       "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  }
+ ],
+ "label": "Sample site as built (main branch)"
+}
