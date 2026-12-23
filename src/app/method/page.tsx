@@ -14,18 +14,19 @@ export default function Method() {
 
       <h2 id="scanner" className="mt-10 text-2xl font-semibold">What the scanner does</h2>
       <ul className="mt-3 list-disc space-y-2 pl-5">
-        <li>Opens each page in headless Chromium, waits for it to load (up to 5 seconds for slow embeds), then runs <a href="https://github.com/dequelabs/axe-core">axe-core</a> {axe.version} inside the page.</li>
+        <li>Opens each page in headless Chromium, waits for it to load (up to 4 seconds for slow embeds; 12 seconds to open the page and 12 for the tests), then runs <a href="https://github.com/dequelabs/axe-core">axe-core</a> {axe.version} inside the page.</li>
         <li>On this site, Chromium comes from <a href="https://github.com/Sparticuz/chromium">@sparticuz/chromium</a>, a build made for serverless functions, driven by playwright-core. Run locally, it uses Playwright&apos;s Chromium. Every report records which browser ran it.</li>
         <li>Runs the rules tagged {WCAG_TAGS.map((t) => <code key={t} className="mr-1">{t}</code>)} plus axe&apos;s best-practice rules. Best-practice results are shown separately and never counted as WCAG failures.</li>
         <li>Picks up to {MAX_PAGES} pages: the address you give, then URLs from the sitemap named in robots.txt or at /sitemap.xml, then links on the first page if the sitemap is short.</li>
         <li>Each failure is filed under the first WCAG 2.2 level A or AA success criterion in the rule&apos;s tags, with a plain-English explanation and fix for the rules small business sites usually fail.</li>
         <li>Results axe can&apos;t decide (for example text over images) are listed as &quot;check by hand&quot;, not counted as passes or failures.</li>
+        <li>Content inside frames from other sites (map embeds, booking or chat widgets) isn&apos;t tested; the frame itself is checked for a title, and axe lists it under &quot;check by hand&quot;.</li>
       </ul>
 
       <h3 className="mt-6 text-lg font-semibold">Guardrails on the public scanner</h3>
       <ul className="mt-2 list-disc space-y-2 pl-5">
         <li>Public http and https addresses only, on ports 80 and 443. Addresses that resolve to private networks are refused, and every request the page makes is checked the same way.</li>
-        <li>6 scans per 10 minutes per visitor and 2 at a time per server, counted in memory. A scan stops starting new pages after about 42 seconds so it finishes inside the function&apos;s 60-second limit.</li>
+        <li>6 scans per 10 minutes per visitor and 2 at a time per server, counted in memory. A scan stops starting new pages after 28 seconds so it finishes inside the functionA scan stops starting new pages after about 42 seconds so it finishes inside the function&apos;s 60-second limit.apos;s 60-second limit; pages it skips are listed in the report.</li>
         <li>Video and audio aren&apos;t downloaded. Nothing is stored: the report goes to your browser only, and the statement page reads it from this tab.</li>
       </ul>
 

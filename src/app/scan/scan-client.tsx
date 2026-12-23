@@ -33,6 +33,7 @@ export function ScanClient() {
         const reader = res.body.getReader()
         const dec = new TextDecoder()
         let buf = ""
+        let finished = false
         for (;;) {
           const { value, done } = await reader.read()
           if (done) break
@@ -47,13 +48,15 @@ export function ScanClient() {
               else setPages((p) => p.map((x) => x.url === line.url ? { ...x, done: true, error: line.result.error, violations: line.result.violations } : x))
             }
             if (line.type === "report") {
+              finished = true
               setReport(line.report)
               try { sessionStorage.setItem("banister:last", JSON.stringify(line.report)) } catch { /* storage full or blocked */ }
               requestAnimationFrame(() => heading.current?.querySelector<HTMLElement>("#verdict")?.focus())
             }
-            if (line.type === "error") setError(line.message)
+            if (line.type === "error") { finished = true; setError(line.message) }
           }
         }
+        if (!finished) setError("The scan stopped before it finished, most likely because it hit the server time limit. Try again in a minute.")
       } catch (e) {
         if (!ctl.signal.aborted) setError(e instanceof Error ? e.message : "The scan failed.")
       }
